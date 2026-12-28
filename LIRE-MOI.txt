@@ -1,0 +1,30 @@
+MON ÉPARGNE
+
+L'application ne contient aucun montant personnel prérempli.
+Le solde est calculé à partir des opérations que tu saisis.
+
+APERÇU SUR ORDINATEUR
+Ouvre index.html dans ton navigateur pour découvrir l'interface.
+Pour utiliser les fonctions d'installation et hors connexion, il faut
+servir les fichiers via HTTPS (ou localhost pour le développement).
+
+INSTALLATION SUR ANDROID
+1. Publie tous les fichiers de ce dossier sur un hébergement web HTTPS.
+   Le fichier index.html doit se trouver à la racine du dossier publié.
+2. Ouvre l'adresse HTTPS sur Android dans Chrome.
+3. Dans le menu du navigateur, choisis « Installer l'application » ou
+   « Ajouter à l'écran d'accueil », selon le navigateur.
+4. Ouvre l'icône Épargne. Après le premier chargement complet,
+   l'application peut fonctionner hors connexion.
+
+UTILISATION
+Ajoute tes versements avec « Ajouter une épargne ».
+Enregistre les sorties avec « Retirer ».
+Dans « Mon objectif », modifie tes objectifs total et hebdomadaire.
+Utilise « Sauvegarder » pour télécharger une copie de tes données.
+« Restaurer » remplace les données de ce navigateur par la copie choisie.
+
+Les données sont enregistrées sur l'appareil dans le navigateur utilisé.
+Elles ne sont pas synchronisées entre ordinateur et téléphone.
+Effacer les données du navigateur peut supprimer ton historique.
+Garde régulièrement une sauvegarde dans un endroit sûr.

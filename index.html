@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#123c35">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Mon Épargne</title>
+</head>
+<body>
+  <main>
+    <header><div class="brand">ME</div><div><p class="eyebrow">Mon espace personnel</p><h1>Mon Épargne</h1></div></header>
+    <section class="balance" aria-label="Solde disponible">
+      <p>Mon solde</p><strong id="balance">0 FCFA</strong><p class="muted">Versements moins retraits</p>
+    </section>
+    <div class="actions"><button id="add">＋ Ajouter une épargne</button><button id="withdraw" class="secondary">− Retirer</button></div>
+    <section class="card">
+      <div class="row"><h2>Mon objectif</h2><button id="editGoal" class="link">Modifier</button></div>
+      <p id="goalText">Aucun objectif défini</p>
+      <progress id="progress" max="100" value="0" aria-label="Progression vers l’objectif"></progress>
+      <p id="remaining" class="small"></p><p id="weekly" class="small"></p>
+    </section>
+    <section class="card"><h2>Historique</h2><p id="empty" class="small">Aucune opération enregistrée.</p><ul id="history"></ul></section>
+    <section class="card"><h2>Mes données</h2><p class="small">Les opérations restent dans ce navigateur. Garde une copie de sauvegarde.</p>
+      <div class="actions"><button id="export" class="secondary">Sauvegarder</button><button id="import" class="secondary">Restaurer</button></div>
+      <input id="file" type="file" accept=".json,application/json" hidden>
+    </section>
+    <p id="notice" role="status" aria-live="polite"></p>
+  </main>
+  <dialog id="entry"><form id="entryForm"><h2 id="entryTitle"></h2>
+    <label>Montant en FCFA<input id="amount" type="number" min="1" step="1" required inputmode="numeric"></label>
+    <label>Date<input id="date" type="date" required></label>
+    <label>Note facultative<input id="note" maxlength="100" placeholder="Ex. épargne de la semaine"></label>
+    <p id="entryError" role="alert"></p><div class="actions"><button type="button" class="secondary" id="cancelEntry">Annuler</button><button>Enregistrer</button></div>
+  </form></dialog>
+  <dialog id="goal"><form id="goalForm"><h2>Mes objectifs</h2>
+    <label>Objectif total en FCFA<input id="target" type="number" min="0" step="1" required inputmode="numeric"></label>
+    <label>Objectif par semaine en FCFA<input id="weekTarget" type="number" min="0" step="1" required inputmode="numeric"></label>
+    <p class="small">Saisis 0 si tu ne souhaites pas définir un objectif.</p>
+    <div class="actions"><button type="button" class="secondary" id="cancelGoal">Annuler</button><button>Enregistrer</button></div>
+  </form></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
